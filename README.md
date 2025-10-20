@@ -101,13 +101,14 @@ To test the simulator with one of these games, navigate into the `src` directory
 
 ```bash
 ./chess_sim.sh ../pgns/capmemel24_1.pgn
+```
 
 ## Chess Pieces Legend
 
 The chess board uses the following symbols to represent pieces:
 
-| Symbol | Piece             | Color  |
-|--------|-----------------|--------|
+| Symbol | Piece            | Color  |
+|--------|------------------|-------|
 | P      | Pawn             | White  |
 | R      | Rook             | White  |
 | N      | Knight           | White  |
