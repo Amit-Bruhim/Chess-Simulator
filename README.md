@@ -79,7 +79,7 @@ For example, for the game `capmemel24_1`, we get:
 Then, the program will ask for the next move, and the user must choose an action:  
 At this point, the current move and board are displayed (e.g., `Move 1/110`):
 
-![Menu Example](images/Menu_example.png)
+![Menu Example](images/menu_example.png)
 
 The available options are:
 
